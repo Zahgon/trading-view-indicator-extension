@@ -96,4 +96,4 @@ class RSIIndicator:
     # ── Multi-timeframe helper ────────────────────────────────────────────────
     def mtf(self, frames: dict[str, pd.Series]) -> dict[str, RSIResult]:
         """Run RSI on multiple timeframes. frames = {'1h': series, '4h': series, ...}"""
-        return {tf: self.calculate(s) for tf, s in frames.items()}
+        pass

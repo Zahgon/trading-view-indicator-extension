@@ -75,10 +75,7 @@ class VWAPIndicator:
         close: pd.Series, volume: pd.Series,
         anchor_idx: int = 0,
     ) -> VWAPResult:
-        return self.calculate(
-            high.iloc[anchor_idx:], low.iloc[anchor_idx:],
-            close.iloc[anchor_idx:], volume.iloc[anchor_idx:],
-        )
+        pass
 
     def _classify(
         self, close, vwap, u1, l1, u2, l2
